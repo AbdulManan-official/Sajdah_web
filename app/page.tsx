@@ -216,7 +216,9 @@ export default function Home() {
               >
                 {/* Download Google Play */}
                 <a
-                  href="#download"
+                  href="https://play.google.com/store/apps/details?id=com.ammobileapps.sajdah"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-primary hover:bg-primary-light text-white font-semibold py-3.5 px-7 rounded-full shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300"
                 >
                   <Download size={18} className="text-secondary" />
@@ -559,7 +561,7 @@ export default function Home() {
             >
               {/* Google Play Store */}
               <a
-                href="https://play.google.com/store"
+                href="https://play.google.com/store/apps/details?id=com.ammobileapps.sajdah"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center gap-4 bg-white hover:bg-zinc-100 text-zinc-950 font-semibold py-3.5 px-8 rounded-full shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]"
